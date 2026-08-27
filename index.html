@@ -1,15 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arshita Savaliya | Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Arshita Savaliya - Senior Software Developer specializing in PHP, Laravel, REST APIs, full-stack web development and scalable applications." />
+  <title>Arshita Savaliya | Senior Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="navbar">
+    <a class="brand" href="#home">AS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <h1>Hello, I am Arshita Savaliya</h1>
-    <h2>PHP / Laravel Developer</h2>
-    <p>Welcome to my portfolio website.</p>
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Arshita <span>Savaliya</span></h1>
+        <h2>Senior Software Developer</h2>
+        <p class="typing-line">I build <span id="typed-text"></span><span class="cursor">|</span></p>
+        <p class="hero-description">
+          Software developer with 5+ years of experience building scalable web applications,
+          backend services, RESTful APIs and database-driven solutions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Work</a>
+          <a class="btn secondary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+        </div>
+        <div class="quick-links">
+          <a href="mailto:arshitasavaliya26@gmail.com">Email</a>
+          <a href="https://github.com/arshitasavaliya26-cloud" target="_blank" rel="noopener">GitHub</a>
+          <a href="#contact">Ontario, Canada</a>
+        </div>
+      </div>
 
+      <div class="hero-visual reveal">
+        <div class="profile-card">
+          <div class="avatar">AS</div>
+          <div class="status"><span></span> Open to opportunities</div>
+          <div class="mini-stack">
+            <span>PHP</span><span>Laravel</span><span>REST API</span><span>MySQL</span>
+          </div>
+        </div>
+        <div class="decor decor-one"></div>
+        <div class="decor decor-two"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">ABOUT ME</p>
+        <h2>Building dependable software from idea to production.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>
+            I am a Senior Software Developer experienced in full-stack development, RESTful APIs,
+            application integrations, relational databases and the complete software development
+            life cycle. I enjoy turning requirements into maintainable, production-ready applications.
+          </p>
+          <p>
+            My background includes architecture discussions, authentication and authorization,
+            API validation, third-party integrations, debugging, performance optimization, code
+            reviews, deployment and technical documentation in Agile environments.
+          </p>
+        </div>
+        <div class="stats reveal">
+          <div><strong>5+</strong><span>Years Experience</span></div>
+          <div><strong>2</strong><span>Featured Live Projects</span></div>
+          <div><strong>MCA</strong><span>Master's Degree</span></div>
+          <div><strong>Full Stack</strong><span>Frontend + Backend</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">EXPERIENCE</p>
+        <h2>Professional Journey</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="card-top">
+              <div>
+                <h3>Software Developer</h3>
+                <p class="company">Tech Talent International · Ennismore, ON</p>
+              </div>
+              <span class="date">Apr 2025 – Jul 2025</span>
+            </div>
+            <ul>
+              <li>Designed, developed and maintained scalable web applications and backend services.</li>
+              <li>Built RESTful APIs and integrated third-party and enterprise systems.</li>
+              <li>Worked with MySQL/PostgreSQL, authentication, authorization, API validation and security practices.</li>
+              <li>Contributed to architecture, code reviews, production debugging, documentation and deployment.</li>
+              <li>Used Git, Docker, CI/CD and cloud-oriented development practices.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="card-top">
+              <div>
+                <h3>Software Developer</h3>
+                <p class="company">Trentium Solutions · Gujarat, India</p>
+              </div>
+              <span class="date">Mar 2021 – Dec 2024</span>
+            </div>
+            <ul>
+              <li>Developed and maintained applications using PHP, Laravel, JavaScript, HTML5 and CSS3.</li>
+              <li>Designed RESTful APIs and integrated internal and third-party services.</li>
+              <li>Built reusable backend components and optimized database queries and application performance.</li>
+              <li>Delivered features through development, testing, deployment and production support.</li>
+              <li>Collaborated with frontend, design, QA and business teams in Agile/Scrum workflows.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">TECHNICAL SKILLS</p>
+        <h2>My Development Toolbox</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+            <span>Responsive Design</span><span>REST API Integration</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">{ }</div>
+          <h3>Backend</h3>
+          <div class="tags">
+            <span>PHP</span><span>Laravel</span><span>Java</span><span>Python</span>
+            <span>RESTful APIs</span><span>Authentication</span><span>Authorization</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">DB</div>
+          <h3>Database</h3>
+          <div class="tags">
+            <span>MySQL</span><span>Relational DB</span><span>Database Design</span>
+            <span>Query Optimization</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">☁</div>
+          <h3>Cloud & DevOps</h3>
+          <div class="tags">
+            <span>Docker</span><span>Kubernetes</span><span>OpenShift</span>
+            <span>AWS</span><span>Azure</span><span>GitHub</span><span>CI/CD</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">✓</div>
+          <h3>Engineering Practices</h3>
+          <div class="tags">
+            <span>Agile</span><span>Scrum</span><span>SDLC</span><span>Code Reviews</span>
+            <span>Unit Testing</span><span>Debugging</span><span>Performance Optimization</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon">⚙</div>
+          <h3>Tools</h3>
+          <div class="tags">
+            <span>Git</span><span>GitHub</span><span>Postman</span><span>Jira</span>
+            <span>Confluence</span><span>VS Code</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FEATURED WORK</p>
+        <h2>Projects I Built</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <p class="project-type">E-Commerce Platform</p>
+            <h3>Highbury Wines</h3>
+            <p>
+              Responsive e-commerce application for browsing wine products, comparing products,
+              managing customer accounts and completing purchases online.
+            </p>
+            <div class="project-features">
+              <span>Product Catalog</span><span>Filters</span><span>Authentication</span>
+              <span>Cart & Checkout</span><span>Order Management</span>
+            </div>
+            <p class="tech"><strong>Tech:</strong> PHP, Laravel, Blade, MySQL, JavaScript, HTML5, CSS3, Bootstrap</p>
+            <a class="project-link" href="https://highburywines.com/" target="_blank" rel="noopener">Visit Live Website →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <p class="project-type">Event Management Platform</p>
+            <h3>WLCM Events</h3>
+            <p>
+              Event management and engagement platform for creating events, managing guests,
+              invitations, RSVPs, event teams, social engagement and analytics.
+            </p>
+            <div class="project-features">
+              <span>Event Creation</span><span>RSVP</span><span>Guest Management</span>
+              <span>Maps</span><span>Analytics</span><span>Subscriptions</span>
+            </div>
+            <p class="tech"><strong>Tech:</strong> PHP, Laravel, Blade, MySQL, JavaScript, HTML5, CSS3, Bootstrap</p>
+            <a class="project-link" href="https://www.wlcmevents.com/" target="_blank" rel="noopener">Visit Live Website →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section education-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">EDUCATION</p>
+        <h2>Academic Background</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card reveal">
+          <span class="degree-year">2020</span>
+          <h3>Master of Computer Application</h3>
+          <p>Gujarat Technological University</p>
+          <small>Gujarat, India</small>
+        </article>
+        <article class="education-card reveal">
+          <span class="degree-year">2017</span>
+          <h3>Bachelor of Computer Application</h3>
+          <p>Gujarat University</p>
+          <small>Gujarat, India</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Interested in working together?</h2>
+          <p>
+            I am open to software development opportunities where I can contribute my
+            full-stack, backend and Laravel experience.
+          </p>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:arshitasavaliya26@gmail.com">
+            <span>Email</span>
+            arshitasavaliya26@gmail.com
+          </a>
+          <a href="tel:+12899252672">
+            <span>Phone</span>
+            +1 (289) 925-2672
+          </a>
+          <div>
+            <span>Location</span>
+            Ontario, Canada
+          </div>
+          <a href="https://github.com/arshitasavaliya26-cloud" target="_blank" rel="noopener">
+            <span>GitHub</span>
+            arshitasavaliya26-cloud
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Arshita Savaliya. Built with HTML, CSS & JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
